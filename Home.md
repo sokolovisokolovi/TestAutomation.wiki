@@ -4,8 +4,8 @@ https://martinfowler.com/bliki/PageObject.html
 https://medium.com/tech-tajawal/page-object-model-pom-design-pattern-f9588630800b
 
 Git
-https://learngitbranching.js.org/ — отличный интерактивный туториал
-https://git-scm.com/book/ru/v2/ — лучшая книга вообще 
+https://learngitbranching.js.org/
+https://git-scm.com/book/ru/v2/ 
 https://hyperskill.org/learn/topic/257/﻿
 https://stepik.org/course/4138/﻿
 http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/ru/index.html
